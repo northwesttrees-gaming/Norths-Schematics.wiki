@@ -1,4 +1,4 @@
 Welcome to the North's Schematics wiki!
 
 ## Pages
-- [Changelog]()
+- [Changelogs](https://github.com/northwesttrees-gaming/Norths-Schematics/wiki/Changlogs)
