@@ -1,5 +1,6 @@
 ## Forge
 ### Minecraft 1.18.2
+- [beta-1.1.0](https://github.com/northwesttrees-gaming/Norths-Schematics/releases/tag/Forge-1.1.0)
 - [beta-1.0.0](https://github.com/northwesttrees-gaming/Norths-Schematics/releases/tag/Forge-1.0.0)
 
 ## Fabric
